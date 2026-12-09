@@ -1,9 +1,9 @@
 # Custom ROM installation guide
 >[!IMPORTANT]
->An unlocked bootloader (https://wiki.lineageos.org/devices/guam/install/variant1/#unlocking-the-bootloader)
->Reading comprehesion
->A microUSB cable
->A computer/a phone with a OTG adapter and something like Bugjaeger
+> An unlocked bootloader (https://wiki.lineageos.org/devices/guam/install/variant1/#unlocking-the-bootloader)
+> Reading comprehesion
+> A microUSB cable
+> A computer/a phone with a OTG adapter and something like Bugjaeger
 
 ## Clean Flash instructions
 - Flash these partitions with fastboot flash, commonly, they´re found in the ROM´s download:
